@@ -1,0 +1,20 @@
+Module 1  Linux (Ubuntu)
+Module 2  Networking
+Module 3  Git & GitHub
+Module 4  Docker
+Module 5  Docker Compose
+Module 6  Jenkins
+Module 7  CI/CD
+Module 8  Nginx
+Module 9  MySQL/PostgreSQL
+Module 10 AWS Fundamentals
+Module 11 Kubernetes
+Module 12 Helm
+Module 13 Terraform
+Module 14 Ansible
+Module 15 Prometheus
+Module 16 Grafana
+Module 17 ELK Stack
+Module 18 SonarQube
+Module 19 Nexus
+Module 20 Argo CD (GitOps)

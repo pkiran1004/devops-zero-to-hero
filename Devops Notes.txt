@@ -1,0 +1,48 @@
+| Command                          | Purpose                   |
+| -------------------------------- | ------------------------- |
+| `docker images`                  | List images               |
+| `docker ps`                      | Show running containers   |
+| `docker ps -a`                   | Show all containers       |
+| `docker logs myapp`              | View logs                 |
+| `docker stop myapp`              | Stop a container          |
+| `docker start myapp`             | Start a stopped container |
+| `docker rm myapp`                | Remove a container        |
+| `docker rmi my-first-devops-app` | Remove an image           |
+
+Build the image:
+
+docker build -t my-first-devops-app .
+
+Start your application:
+
+docker run -d -p 3000:3000 --name myapp my-first-devops-app
+
+Shell into a running container:
+
+docker exec -it myapp sh
+
+Inspect:
+
+docker inspect myapp
+
+Disk usage:
+
+docker system df
+
+Remove stopped containers:
+
+docker container prune
+
+Remove unused images:
+
+docker image prune
+
+Remove unused volumes:
+
+docker volume prune
+
+Remove everything unused:
+
+docker system prune
+Be careful: this deletes unused Docker resources.
+
