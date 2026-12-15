@@ -1,0 +1,3 @@
+# Lab 07: Controlled load and tail latency
+
+In terminal A, from repo root, `cd learning/examples/app && python3 app.py` (the sample binds all interfaces; run inside isolated VM or change bind to 127.0.0.1 before running). In terminal B use `python3 learning/academy/examples/load.py --requests 40 --workers 2` then repeat with 8 workers. Script is hardcoded to localhost, bounded to 100 requests and 8 workers. Expect successful requests and nonnegative latency; no guaranteed performance gain. Compare p50/p95, throughput and error count. The example HTTPServer handles requests serially; discuss how concurrent server and connection reuse change results. Stop A with Ctrl+C. Never direct load at external or shared systems.

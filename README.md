@@ -2,6 +2,10 @@
 
 A free, self-paced, practical learning curriculum from first terminal command to cloud-native delivery, security and reliability. No paid course is required for the core local route.
 
+## Professional academy — new expanded curriculum
+
+**Start with the [experience-based academy](learning/academy/README.md).** The expanded 36-week syllabus covers 32 modules across six competency levels, from beginner to architect. Choose a [role-specific path](learning/academy/ROLES.md), check the [skill matrix](learning/academy/SKILL-MATRIX.md), practice [advanced labs](learning/academy/labs/README.md) and pass [level assessments](learning/academy/ASSESSMENTS.md). The original 120-day curriculum is retained as an accelerated core route.
+
 ## Start here
 1. [Environment setup and safety](learning/SETUP.md)
 2. [120-day roadmap](learning/ROADMAP.md)
