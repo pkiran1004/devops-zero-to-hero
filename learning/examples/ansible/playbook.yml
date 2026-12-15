@@ -1,0 +1,10 @@
+---
+- name: Local idempotence exercise
+  hosts: all
+  gather_facts: false
+  tasks:
+    - name: Create demo file
+      ansible.builtin.copy:
+        content: "hello devops\n"
+        dest: /tmp/dzh-ansible-demo.txt
+        mode: '0644'

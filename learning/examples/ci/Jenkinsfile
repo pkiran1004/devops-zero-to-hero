@@ -1,0 +1,7 @@
+pipeline {
+  agent any
+  stages {
+    stage('Test') { steps { sh 'cd learning/examples/app && python3 -m unittest -v' } }
+    stage('Build') { steps { sh 'docker build -t dzh-app:ci learning/examples/app' } }
+  }
+}
